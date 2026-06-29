@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR3ed061/v1
+canonical_location: https://kanripo.org/bkk/KR3ed061/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 丁甘仁先生家傳珍方
+  identifiers:
+    krp: KR3ed061
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat02200
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed061.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ed061_000.yaml, hash: 'sha256:1a5564b430011bfcac8849770528285a04a943bbf8b3aeec11c319b0ae0acea0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ed061_000.markers.yaml, hash: 'sha256:bd41f60d8bbf26b99584deb5f236441194c5a71304fc639c652284ef2b1d1aac'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ed061_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 3789
+  label: 一丸部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed061_jc_000-d3.h1s1
+    span:
+    - body
+    - 3789
+    - 7069
+  label: 二散部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed061_jc_000-d4.h1s1
+    span:
+    - body
+    - 7069
+    - 11299
+  label: 三膏方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed061_jc_000-d5.h1s1
+    span:
+    - body
+    - 11299
+    - 14452
+  label: 四丹方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed061_jc_000-d6.h1s1
+    span:
+    - body
+    - 14452
+    - 20579
+  label: 五雜方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed061_jc_000-d7.h1s1
+    span:
+    - body
+    - 20579
+    - 21037
+  label: 六外症藥加細料
+  type: section
+  level: 1
+hash: sha256:278fe29643eba5b2bdcb53248511e9c8d3c4c9f1a39c6b6fb3c6d677ffa6eef5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
