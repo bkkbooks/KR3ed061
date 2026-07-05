@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ed061_000.yaml, hash: 'sha256:1a5564b430011bfcac8849770528285a04a943bbf8b3aeec11c319b0ae0acea0'}
+  - {seq: 0, filename: KR3ed061_000.yaml, hash: 'sha256:0163a1785126f977e7699c027f8128361fd9c41f198236cf0696e4cb6cc68319'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed061_000.markers.yaml, hash: 'sha256:bd41f60d8bbf26b99584deb5f236441194c5a71304fc639c652284ef2b1d1aac'}
+  - {seq: 0, role: markers, filename: assets/KR3ed061_000.markers.yaml, hash: 'sha256:8656676effab3f5b47c1fbddf2783b54c233154bd05cbce85aa97e7a6c4ec17c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -81,7 +81,4 @@ table_of_contents:
   label: 六外症藥加細料
   type: section
   level: 1
-hash: sha256:278fe29643eba5b2bdcb53248511e9c8d3c4c9f1a39c6b6fb3c6d677ffa6eef5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:06b91e98294ea2a3e7868b5b9fcb012c530174cab73d1616797d7d4ac66c16a2
