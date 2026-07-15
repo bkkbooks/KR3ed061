@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ed061/v1
 canonical_location: https://kanripo.org/bkk/KR3ed061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 丁甘仁先生家傳珍方
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ed061_000.yaml, hash: 'sha256:0163a1785126f977e7699c027f8128361fd9c41f198236cf0696e4cb6cc68319'}
+  - {seq: 0, filename: KR3ed061_000.yaml, hash: 'sha256:7f8f385521c7029af4a1be3c49fe421b12a58b0e1f0e7b0fff18786199df9805'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed061_000.markers.yaml, hash: 'sha256:8656676effab3f5b47c1fbddf2783b54c233154bd05cbce85aa97e7a6c4ec17c'}
+  - {seq: 0, role: markers, filename: assets/KR3ed061_000.markers.yaml, hash: 'sha256:200ffb60a307f424c2c74b718584028ad639f1e477f37b6db2ca72935511e577'}
 table_of_contents:
 - ref:
     seq: 0
@@ -81,4 +81,7 @@ table_of_contents:
   label: 六外症藥加細料
   type: section
   level: 1
-hash: sha256:06b91e98294ea2a3e7868b5b9fcb012c530174cab73d1616797d7d4ac66c16a2
+hash: sha256:9a24ccb9061fecedb6a6f49d247cf6db37185b77497f866a68d93ddb65e07012
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
