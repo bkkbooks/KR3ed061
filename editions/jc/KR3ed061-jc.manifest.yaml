@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ed061_000-jc.yaml, hash: 'sha256:0163a1785126f977e7699c027f8128361fd9c41f198236cf0696e4cb6cc68319'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed061_000-jc.markers.yaml, hash: 'sha256:38d090cd056d4dca8376e915c4089252d23fa6feca8d5728d0d4b79e1e9c16e0'}
+  - {seq: 0, role: markers, filename: assets/KR3ed061_000-jc.markers.yaml, hash: 'sha256:78841fddfedbfde05b09354a8d9b528efcb02a1e71f08db43961073a0b5f239b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -81,4 +81,4 @@ table_of_contents:
   label: 六外症藥加細料
   type: section
   level: 1
-hash: sha256:45d2494c87be108b01664cc7339a25dcb045a8835018f7adca35a315d5d4ee5f
+hash: sha256:cef1d5de0eae8046c58ba5cc4a40a93fe7b6ca0784acdf5d597886e553f43965
